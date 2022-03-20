@@ -89,3 +89,5 @@ server {
   }
 }
 ```
+### Alphabetical index of directives of Nginx
+[List of directives in Nginx's configuration file](http://nginx.org/en/docs/dirindex.html)
