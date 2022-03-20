@@ -2,7 +2,7 @@
 - [General understanding on OSI model](https://www.youtube.com/watch?v=e4S8zfLdLgQ)
 - [How website works - part 1/2](https://www.youtube.com/watch?v=e4S8zfLdLgQ): Frontend, request, response, header, HTTP's methods
 - [How website works - part 2/2](https://www.youtube.com/watch?v=FTAPjr7vgxE): web server, backend      
-- [How to Build a simple HTTP server from scratch (using C)](https://medium.com/from-the-scratch/http-server-what-do-you-need-to-know-to-build-a-simple-http-server-from-scratch-d1ef8945e4fa)
+
 
 ## Testers
 - [webserv_tester](https://github.com/acoudert/webserv_tester) by [@acoudert](https://github.com/acoudert)
@@ -91,3 +91,14 @@ server {
 ```
 ### Alphabetical index of directives of Nginx
 [List of directives in Nginx's configuration file](http://nginx.org/en/docs/dirindex.html)
+
+## Socket programming
+- [How to Build a simple HTTP server from scratch (using C)](https://medium.com/from-the-scratch/http-server-what-do-you-need-to-know-to-build-a-simple-http-server-from-scratch-d1ef8945e4fa)
+- [Socket programming in C++](https://www.geeksforgeeks.org/socket-programming-cc/)
+- part 1 : https://www.youtube.com/watch?v=LtXEMwSG5-8<br>
+- part 2 : https://www.youtube.com/watch?v=mStnzIEprH8<br>
+
+## Others
+
+- [Difference between URI and URL](https://www.youtube.com/watch?v=vpYct2npKD8)
+- [Difference between APIs | REST | REST APIs](https://youtu.be/FOZtRzY5x8E)
