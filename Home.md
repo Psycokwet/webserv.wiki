@@ -10,57 +10,57 @@
 
 ## Configuration File
 
-### Directives
+### What does Config file have inside?
 
-#### workers : ```workers number;```
+- workers : ```workers number;```
 
 sets a number of workers thread
 
-#### location : ```location [ = | ~ | ~* | ^~ ] uri;```
+- location : ```location [ = | ~ | ~* | ^~ ] uri;```
 
 sets configuration depending on the given uri.
 
-#### listen : ```listen address[:port];``` or ```listen port;```
+- listen : ```listen address[:port];``` or ```listen port;```
 
 bind the given address to the port. if no address is given, binds 0.0.0.0. if no port is given, binds 80.
 
-#### server_name : ```server_name name ...;```
+- server_name : ```server_name name ...;```
 
 sets names of a virtual server.
 
-#### root : ```root path;```
+- root : ```root path;```
 
 sets the directory for requests.
 
-#### auth : ```auth login:password;```
+- auth : ```auth login:password;```
 
 restrict a route to a user.
 
-#### error_page : ```error_page code ... uri;```
+- error_page : ```error_page code ... uri;```
 
 defines the URI that will be shown for the specified errors.
 
-#### upload : ```upload directory;```
+- upload : ```upload directory;```
 
 defines a directory to upload file.
 
-#### autoindex : ```autoindex on | off;``` (default off)
+- autoindex : ```autoindex on | off;``` (default off)
 
 enables or disables the directory listing output.
 
-#### index : ```index file ...;```
+- index : ```index file ...;```
 
 defines files that will be used as an index.
 
-#### cgi : ```cgi extension cgi_path;```
+- cgi : ```cgi extension cgi_path;```
 
 defines a CGI binary that will be executed for the given extension.
 
-#### cgi-bin : ```cgi-bin folder_path;``` (default ./cgi-bin)
+- cgi-bin : ```cgi-bin folder_path;``` (default ./cgi-bin)
 
 defines a folder where to search CGI binaries.
 
-### Example
+### Example of Config file
 
 ```
 workers 4;
