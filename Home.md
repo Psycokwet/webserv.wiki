@@ -10,7 +10,7 @@
 
 ## Configuration File
 
-### What does Config file have inside?
+### What should Config file have inside? (its Directives)
 
 - workers : ```workers number;```
 
