@@ -1,4 +1,4 @@
-## References:
+## References
 - [General understanding on OSI model](https://www.youtube.com/watch?v=e4S8zfLdLgQ)
 - [How website works - part 1/2](https://www.youtube.com/watch?v=e4S8zfLdLgQ): Frontend, request, response, header, HTTP's methods
 - [How website works - part 2/2](https://www.youtube.com/watch?v=FTAPjr7vgxE): web server, backend      
