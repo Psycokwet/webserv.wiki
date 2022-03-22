@@ -98,6 +98,12 @@ server {
 - part 1 : https://www.youtube.com/watch?v=LtXEMwSG5-8<br>
 - part 2 : https://www.youtube.com/watch?v=mStnzIEprH8<br>
 
+### Select and non-blocking
+
+[Select](https://www.lowtek.com/sockets/select.html)
+
+[Non-blocking I/O](https://www.ibm.com/support/knowledgecenter/ssw_ibm_i_72/rzab6/xnonblock.htm)
+
 ## Others
 
 - [Difference between URI and URL](https://www.youtube.com/watch?v=vpYct2npKD8)
