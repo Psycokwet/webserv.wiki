@@ -97,6 +97,7 @@ server {
 - [Socket programming in C++](https://www.geeksforgeeks.org/socket-programming-cc/)
 - part 1 : https://www.youtube.com/watch?v=LtXEMwSG5-8<br>
 - part 2 : https://www.youtube.com/watch?v=mStnzIEprH8<br>
+- Socket programming using SELECT : https://www.geeksforgeeks.org/socket-programming-in-cc-handling-multiple-clients-on-server-without-multi-threading/
 
 ### Select and non-blocking
 
