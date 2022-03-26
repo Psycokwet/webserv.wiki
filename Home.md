@@ -22,7 +22,19 @@ sets configuration depending on the given uri.
 
 - listen : ```listen address[:port];``` or ```listen port;```
 
-bind the given address to the port. if no address is given, binds 0.0.0.0. if no port is given, binds 80.
+Sets the address and port for IP, or the path for a UNIX-domain socket on which the server will accept requests. Both address and port, or only address or only port can be specified. An address may also be a hostname, for example:
+
+    listen 127.0.0.1:8000;
+    listen 127.0.0.1;
+    listen 8000;
+    listen *:8000;
+    listen localhost:8000;
+
+IPv6 addresses (0.7.36) are specified in square brackets:
+
+    listen [::]:8000;
+    listen [::1];
+
 
 - server_name : ```server_name name ...;```
 
