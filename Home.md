@@ -104,6 +104,9 @@ server {
 ### Alphabetical index of directives of Nginx
 [List of directives in Nginx's configuration file](http://nginx.org/en/docs/dirindex.html)
 
+### How to deal with several server_names listen to the same port?
+http://nginx.org/en/docs/http/request_processing.html
+
 ## Socket programming
 - [How to Build a simple HTTP server from scratch (using C)](https://medium.com/from-the-scratch/http-server-what-do-you-need-to-know-to-build-a-simple-http-server-from-scratch-d1ef8945e4fa)
 - [Socket programming in C++](https://www.geeksforgeeks.org/socket-programming-cc/)
