@@ -113,6 +113,7 @@ http://nginx.org/en/docs/http/request_processing.html
 - part 1 : https://www.youtube.com/watch?v=LtXEMwSG5-8<br>
 - part 2 : https://www.youtube.com/watch?v=mStnzIEprH8<br>
 - Socket programming using SELECT : https://www.geeksforgeeks.org/socket-programming-in-cc-handling-multiple-clients-on-server-without-multi-threading/
+- Difference between socket and port: https://stackoverflow.com/questions/25356976/confused-between-ports-and-sockets
 
 ### Select and non-blocking
 
