@@ -115,6 +115,7 @@ http://nginx.org/en/docs/http/request_processing.html
 - Socket programming using SELECT : https://www.geeksforgeeks.org/socket-programming-in-cc-handling-multiple-clients-on-server-without-multi-threading/
 - Difference between socket and port (long but with details and simple): https://stackoverflow.com/questions/25356976/confused-between-ports-and-sockets
 - Difference between socket and port (shorter, easier, more practical): https://stackoverflow.com/questions/152457/what-is-the-difference-between-a-port-and-a-socket
+- Socket in Operating System (clear explanation): https://www.youtube.com/watch?v=uagKTbohimU
 
 ### Select and non-blocking
 
