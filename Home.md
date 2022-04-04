@@ -118,6 +118,7 @@ http://nginx.org/en/docs/http/request_processing.html
 - Socket is IP address + port. Port is just a number. Each client has its own socket. If in the same computer (same IP), there are two request to server, host computer will create another port, therefore create another socket to server.
 
 - Socket in Operating System (clear explanation): https://www.youtube.com/watch?v=uagKTbohimU
+- Port Addressing/ Port number (clear explanation): https://www.youtube.com/watch?v=AroUUkB-lsA&list=PLBlnK6fEyqRgMCUAG0XRw78UA8qnv6jEx&index=11
 
 ### Select and non-blocking
 
