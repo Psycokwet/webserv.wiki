@@ -28,4 +28,10 @@ IPv6 addresses are specified in square brackets:
     Syntax: 	server_name name ...;
     Default: 	server_name "";
     Context: 	server
+
+## index
+
+    Syntax: 	index file ...;
+    Default: 	index index.html;
+    Context: 	http, server, location
     
