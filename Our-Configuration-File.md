@@ -50,7 +50,7 @@ IPv6 addresses are specified in square brackets:
     Syntax: 	location [ = | ~ | ~* | ^~ ] uri { ... }
                 location @name { ... }
     Default: 	—
-    Context: 	server, location
+    Context: 	server
 
 ## error_page 
 
