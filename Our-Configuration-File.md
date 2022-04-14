@@ -54,7 +54,7 @@ IPv6 addresses are specified in square brackets:
 
 ## error_page 
 
-    Syntax: 	error_page code ... [=[response]] uri;
+    Syntax: 	error_page code ... uri;
     Default: 	—
     Context: 	server, location, if in location
 
