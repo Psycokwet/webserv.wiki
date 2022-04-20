@@ -11,7 +11,7 @@
 ## Configuration File
 
 ### What should Config file have inside? (its Directives)
-- Understanding NGINX config file structure: https://www.digitalocean.com/community/tutorials/understanding-the-nginx-configuration-file-structure-and-configuration-contexts
+- [Understanding NGINX config file structure](https://www.digitalocean.com/community/tutorials/understanding-the-nginx-configuration-file-structure-and-configuration-contexts)
 
 - workers : ```workers number;```
 
