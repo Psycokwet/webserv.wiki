@@ -132,3 +132,4 @@ http://nginx.org/en/docs/http/request_processing.html
 - [Difference between URI and URL](https://www.youtube.com/watch?v=vpYct2npKD8)
 - [Difference between APIs | REST | REST APIs](https://youtu.be/FOZtRzY5x8E)
 - Web pages, static vs Dynamic, Web Apps: https://www.youtube.com/watch?v=ylbQrYhfa18&ab_channel=TheTechCave
+- cgi info https://www.tutorialspoint.com/cplusplus/cpp_web_programming.htm
