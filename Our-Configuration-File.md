@@ -17,10 +17,7 @@ Sets the address and port for IP on which the server will accept requests. Both 
     listen *:8000;
     listen localhost:8000;
 
-IPv6 addresses are specified in square brackets:
-
-    listen [::]:8000;
-    listen [::1];
+Don't support: IPv6 addresses (which are specified in square brackets: listen [::]:8000; listen [::1];)
 
 ## root
 
