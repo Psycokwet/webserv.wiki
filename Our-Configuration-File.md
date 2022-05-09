@@ -18,6 +18,7 @@ Sets the address and port for IP on which the server will accept requests. Both 
     listen localhost:8000;
 
 Don't support: IPv6 addresses (which are specified in square brackets: listen [::]:8000; listen [::1];)
+- Port needs to be larger than 1024 (the socket API bind() to a port less than 1024, such as 80 , need root access), [Ref](https://stackoverflow.com/questions/18480201/ubuntu-nginx-emerg-bind-to-0-0-0-080-failed-13-permission-denied)
 
 ## root
 
