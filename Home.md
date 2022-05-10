@@ -109,15 +109,21 @@ server {
 http://nginx.org/en/docs/http/request_processing.html
 
 ## Socket programming
+
+### One Client connects to One Server:
 - [How to Build a simple HTTP server from scratch (using C): One client connects to one server](https://medium.com/from-the-scratch/http-server-what-do-you-need-to-know-to-build-a-simple-http-server-from-scratch-d1ef8945e4fa)
 - [Socket programming in C++](https://www.geeksforgeeks.org/socket-programming-cc/)
+
+### Multiple clients connect to One Server:
 - part 1 : https://www.youtube.com/watch?v=LtXEMwSG5-8<br>
 - part 2 : https://www.youtube.com/watch?v=mStnzIEprH8<br>
 - Socket programming using SELECT : https://www.geeksforgeeks.org/socket-programming-in-cc-handling-multiple-clients-on-server-without-multi-threading/
-- Difference between socket and port (long but with details and simple): https://stackoverflow.com/questions/25356976/confused-between-ports-and-sockets
-- Difference between socket and port (shorter, easier, more practical): https://stackoverflow.com/questions/152457/what-is-the-difference-between-a-port-and-a-socket
+
+### Understand socket , fd, port, address
 - Socket is IP address + port. Port is just a number. Each client has its own socket. If in the same computer (same IP), there are two request to server, host computer will create another port, therefore create another socket to server.
 
+- Difference between socket and port (long but with details and simple): https://stackoverflow.com/questions/25356976/confused-between-ports-and-sockets
+- Difference between socket and port (shorter, easier, more practical): https://stackoverflow.com/questions/152457/what-is-the-difference-between-a-port-and-a-socket
 - Socket in Operating System (clear explanation): https://www.youtube.com/watch?v=uagKTbohimU
 - Port Addressing/ Port number (clear explanation): https://www.youtube.com/watch?v=AroUUkB-lsA&list=PLBlnK6fEyqRgMCUAG0XRw78UA8qnv6jEx&index=11
 
