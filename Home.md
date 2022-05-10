@@ -109,7 +109,7 @@ server {
 http://nginx.org/en/docs/http/request_processing.html
 
 ## Socket programming
-- [How to Build a simple HTTP server from scratch (using C)](https://medium.com/from-the-scratch/http-server-what-do-you-need-to-know-to-build-a-simple-http-server-from-scratch-d1ef8945e4fa)
+- [How to Build a simple HTTP server from scratch (using C): One client connects to one server](https://medium.com/from-the-scratch/http-server-what-do-you-need-to-know-to-build-a-simple-http-server-from-scratch-d1ef8945e4fa)
 - [Socket programming in C++](https://www.geeksforgeeks.org/socket-programming-cc/)
 - part 1 : https://www.youtube.com/watch?v=LtXEMwSG5-8<br>
 - part 2 : https://www.youtube.com/watch?v=mStnzIEprH8<br>
