@@ -24,7 +24,7 @@ Don't support: IPv6 addresses (which are specified in square brackets: listen [:
 
     Syntax: 	root path;
     Default: 	root html;
-    Context: 	server, location, if in location
+    Context: 	server, location
 
 ## server_name
 
@@ -46,7 +46,7 @@ Don't support: IPv6 addresses (which are specified in square brackets: listen [:
 
 ## location 
     Syntax: 	location uri { ... }
-                location @name { ... }
+                
     Default: 	—
     Context: 	server
 
