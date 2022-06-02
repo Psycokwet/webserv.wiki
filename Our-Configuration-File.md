@@ -1,7 +1,7 @@
 # Our Directive List
 Difference between ours and Nginx Directives:
 - No http context
-- Have new directives: `method, cgi, cgi-pass`
+- Have new directives: `method, cgi`
 - Simpler in Syntax
 
 ## listen
@@ -67,7 +67,7 @@ Example:
 File upload size in Nginx is limited to 1MB by default, which is the lowest limit for some platforms, particularly for sites that permit their users to upload items such as videos and images. In such a case, when a user tries to upload files of 1.5MB or greater than the default value, he will encounter the error: “Nginx 413 Request Entity Too Large”. This “Nginx 413 Request Entity Too Large” error indicates that the webserver is set up to limit large file sizes. Now how will you resolve this issue? In Nginx, we can fix this error by setting the value of the “client_max_body_size” file.
 - [Ref](https://linuxhint.com/what-is-client-max-body-size-nginx/)
 ## cgi
-    Syntax: 	cgi abc/xyz/lmn
+    Syntax: 	cgi .php abc/xyz/lmn
     Default: 	""
     Context: 	server, location  
 
